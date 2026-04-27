@@ -14,16 +14,15 @@ format:
   </div>
 
   <!-- Nombre y cargo -->
-  <h1>Tu Nombre Aquí</h1>
+  <h1>Josue Reza Bada</h1>
   <p class="subtitle">
-    Estudiante de Licenciatura-Maestría-Doctorado · Universidad  Autónoma de Querétaro
+    Estudiante de Licenciatura de Microbiología de la Universidad  Autónoma de Querétaro
   </p>
 
   <!-- Bio corta -->
   <p>
-    Bienvenido/a a mi sitio personal. Soy estudiante de [tu área de estudio],
-    con interés en [tema 1], [tema 2] y [tema 3]. Actualmente trabajo en
-    [proyecto o tesis] bajo la supervisión del Dr. [Nombre].
+    Bienvenido/a a mi sitio personal. Soy estudiante de microbiología,
+    con interés en inmnología, biología molecular y genética. Actualmente me encuentro estudiando el 6o semestre de la carrera
   </p>
 
   <!-- Botones de acción -->
@@ -49,6 +48,7 @@ format:
     Describe aquí tu trayectoria académica de manera más detallada. Puedes
     hablar de tu institución, tu área de especialización y qué te motivó a
     elegirla. Este espacio es tuyo para contar tu historia de forma auténtica.
+     Sinceramente esta carrera me ha gustado mucho, ya que he podido aprender mucho sobre el mundo microscopico, como ya saben voy en 6to semestre y lo que he aprendido es muchisimo si comparamos mi conocimiento con los primeros semestres. Regresando en el tiempo podría decir que encontre la carrera por cuenta propia y no a causa de la promoción de la misma, ya que como en prepa sabía que me 
   </p>
 
   <p>
